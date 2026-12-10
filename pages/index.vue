@@ -90,26 +90,29 @@
           <div class="section-divider mt-6"></div>
         </div>
 
-        <NuxtLink to="/activities/special-lecture"
+        <NuxtLink to="/activities/logo-competition"
           class="group block card-hover bg-white rounded-3xl overflow-hidden shadow-lg border border-kaiho-green/20 fade-in">
           <div class="h-2 bg-gradient-to-r from-kaiho-green via-emerald-400 to-kaiho-green"></div>
           <div class="grid md:grid-cols-2">
-            <div class="relative min-h-[16rem] overflow-hidden bg-neutral-100">
-              <img :src="`${baseURL}images/special-lecture-2026-poster.png`"
-                   alt="令和8年度 創立記念特設授業 講師募集ポスター"
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+            <div class="relative min-h-[16rem] overflow-hidden bg-gradient-to-br from-kaiho-green-dark via-kaiho-green to-emerald-600 flex items-center justify-center p-8">
+              <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2260%22%3E%3Cpath d=%22M30 0L60 30L30 60L0 30Z%22 fill=%22none%22 stroke=%22white%22 stroke-width=%220.5%22/%3E%3C/svg%3E'); background-size: 60px 60px;"></div>
+              <div class="relative text-center text-white group-hover:scale-105 transition-transform duration-500">
+                <p class="text-xs font-bold tracking-[0.3em] uppercase text-kaiho-gold mb-3">Logo Design Competition</p>
+                <p class="text-3xl md:text-4xl font-black tracking-tight leading-tight">開邦雄飛会<br>ロゴデザイン募集</p>
+                <p class="mt-4 text-sm text-white/80">大賞 1名・雄飛賞 1名</p>
+              </div>
             </div>
             <div class="p-8 md:p-10 flex flex-col justify-center">
               <div class="flex flex-wrap items-center gap-2 mb-3">
-                <span class="bg-kaiho-green text-white text-xs font-black px-3 py-1 rounded-full tracking-wide">講師募集中</span>
-                <span class="bg-kaiho-green/10 text-kaiho-green text-xs font-bold px-3 py-1 rounded-full">2026年10月30日（金）</span>
+                <span class="bg-kaiho-green text-white text-xs font-black px-3 py-1 rounded-full tracking-wide">募集中</span>
+                <span class="bg-kaiho-green/10 text-kaiho-green text-xs font-bold px-3 py-1 rounded-full">締切 2027年1月4日（月）</span>
               </div>
-              <h3 class="text-2xl md:text-3xl font-black tracking-tight mb-3 text-neutral-900">創立記念特設授業</h3>
+              <h3 class="text-2xl md:text-3xl font-black tracking-tight mb-3 text-neutral-900">ロゴデザインコンペ</h3>
               <p class="text-neutral-600 text-sm leading-relaxed mb-6">
-                各分野で活躍する卒業生が講師として母校を訪れ、在校生にキャリアの歩みや想いを「授業」として届けます。2026年度の講師を募集しています。
+                開邦雄飛会のシンボルとなるロゴデザインを募集します。応募資格は開邦高校の在校生・卒業生。採用作品はウェブサイト、SNS、印刷物、イベント等で幅広く使用します。
               </p>
               <span class="inline-flex items-center gap-2 text-kaiho-green font-bold text-sm group-hover:gap-3 transition-all">
-                特設授業ページを見る <span>&rarr;</span>
+                募集要項を見る <span>&rarr;</span>
               </span>
             </div>
           </div>
