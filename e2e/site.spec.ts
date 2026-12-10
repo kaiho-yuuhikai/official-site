@@ -15,6 +15,7 @@ const pages = [
   { path: '/blog/career-crossroads-manual', name: 'キャリクロ運営マニュアル' },
   { path: '/news/soukai', name: '令和8年度定期総会' },
   { path: '/activities/special-lecture', name: '創立記念特設授業' },
+  { path: '/activities/logo-competition', name: 'ロゴデザインコンペ募集要項' },
   { path: '/archive/daidosoukai', name: '大同窓会 過去の記録' },
 ]
 
@@ -181,13 +182,33 @@ test('トップページのヒーローの特設授業ボタンが特設授業�
   expect(href).not.toContain('docs.google.com')
 })
 
-test('トップページの注目イベントセクションが特設授業ページへリンクする', async ({ page }) => {
+test('トップページの注目イベントセクションがロゴデザインコンペ募集要項へリンクする', async ({ page }) => {
   await page.goto('/')
   const section = page.locator('#featured-event')
   await expect(section).toBeVisible()
   await expect(section).toContainText('注目イベント')
-  const link = section.locator('a[href*="/activities/special-lecture"]')
+  await expect(section).toContainText('ロゴデザインコンペ')
+  await expect(section).toContainText('2027年1月4日（月）')
+  await expect(section).not.toContainText('講師募集中')
+  const link = section.locator('a[href*="/activities/logo-competition"]')
   await expect(link.first()).toBeVisible()
+  await link.first().click()
+  await expect(page).toHaveURL(/\/activities\/logo-competition/)
+  await expect(page.locator('h1')).toContainText('ロゴデザインコンペ')
+})
+
+test('ロゴデザインコンペ募集要項ページに主要な項目と応募先がある', async ({ page }) => {
+  await page.goto('/activities/logo-competition')
+  const body = page.locator('body')
+  for (const text of [
+    '1．趣旨', 'デザインの条件', '3．応募資格', '4．応募方法',
+    '募集開始：2026年12月8日（火）', '2027年1月4日（月）',
+    '◎大賞', '〇雄飛賞', '9．著作権等の取り扱い', '10．生成AIの利用', '問い合わせ・応募先',
+  ]) {
+    await expect(body).toContainText(text)
+  }
+  const apply = page.locator('a[href^="mailto:alumni@kaihoyuhi.com"]')
+  await expect(apply.first()).toBeVisible()
 })
 
 test('トップページの注力事業セクションに創立記念特設授業のカードがない', async ({ page }) => {
