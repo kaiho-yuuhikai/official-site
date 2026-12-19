@@ -33,7 +33,8 @@
             <div class="flex flex-wrap gap-2">
               <span v-for="(m, mi) in role.members" :key="mi"
                     class="inline-flex items-center gap-1.5 bg-white border border-neutral-200 rounded-lg px-3 py-1 text-sm font-bold text-neutral-900 shadow-sm">
-                <span class="text-xs text-neutral-500 font-normal">{{ m.generation }}</span>
+                <template v-if="m.name">{{ m.name }}</template>
+                <span v-else class="text-xs text-neutral-500 font-normal">{{ m.generation }}</span>
               </span>
               <span v-if="role.recruiting"
                     class="inline-flex items-center gap-1.5 bg-kaiho-green/5 border border-kaiho-green/20 rounded-lg px-3 py-1 text-xs font-bold text-kaiho-green">
@@ -169,7 +170,7 @@ function getBgClass(index: number) {
 
 const officerRoles = [
   { role: '会長', members: [{ generation: '3期' }] },
-  { role: '副会長', members: [{ generation: '3期' }, { generation: '16期' }] },
+  { role: '副会長', members: [{ generation: '3期' }, { name: '上間祥子' }] },
   { role: '事務局長', members: [{ generation: '15期' }] },
   { role: '事務局長補佐', members: [{ generation: '18期' }] },
   { role: '会計', members: [{ generation: '20期' }, { generation: '24期' }] },
@@ -181,7 +182,7 @@ const officerRoles = [
     { generation: '19期' },
     { generation: '26期' },
     { generation: '36期' },
-    { generation: '20期' },
+    { name: '砂川佳慧' },
     { generation: 'PTA' },
   ], recruiting: true },
 ]
