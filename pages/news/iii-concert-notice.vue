@@ -61,26 +61,6 @@
           </dl>
         </div>
 
-        <!-- お問い合わせ -->
-        <div class="mt-8 bg-white rounded-2xl p-8 border border-neutral-100">
-          <h2 class="text-lg font-bold text-neutral-900 mb-4">お問い合わせ</h2>
-          <p class="text-sm font-bold text-neutral-700 mb-3">Ⅲ concert実行委員会</p>
-          <dl class="space-y-2">
-            <div class="flex gap-3 items-center">
-              <dt class="text-xs font-bold text-neutral-500 w-14 shrink-0">E-mail</dt>
-              <dd class="text-sm text-neutral-700">
-                <a href="mailto:iiitrio.info@gmail.com" class="text-kaiho-green hover:underline">iiitrio.info@gmail.com</a><!-- allow-secret:personal-email 実行委員会の問い合わせ窓口として意図的に公開しているアドレス -->
-              </dd>
-            </div>
-            <div class="flex gap-3 items-center">
-              <dt class="text-xs font-bold text-neutral-500 w-14 shrink-0">TEL</dt>
-              <dd class="text-sm text-neutral-700">
-                <a href="tel:07056900195" class="text-kaiho-green hover:underline">070-5690-0195</a><!-- allow-secret:jp-mobile-phone 公演の予約窓口として意図的に公開している番号 -->
-              </dd>
-            </div>
-          </dl>
-        </div>
-
         <!-- お知らせ一覧へ戻る -->
         <div class="mt-12 text-center">
           <NuxtLink to="/news" class="inline-flex items-center gap-2 text-sm text-neutral-500 hover:text-kaiho-green transition-colors">
